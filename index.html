@@ -221,5 +221,7 @@
 if(el)el.addEventListener('click',function(){var now=Date.now();n=(now-ts<650)?n+1:1;ts=now;
 if(n>=3){n=0;location.href='fish/';}});})();
 </script>
+	<!-- WebMCP: read-only tools for in-browser AI agents; a no-op where the API is absent (ADR 0100) -->
+	<script defer src="assets/js/webmcp.js"></script>
 </body>
 </html>
