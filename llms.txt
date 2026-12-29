@@ -35,7 +35,8 @@ Personal landing page of a software engineering leader. Currently Head of Engine
 ## Optional
 
 - [llms-full.txt](https://velesnitski.github.io/llms-full.txt): extended profile in one file
+- [agents.md](https://velesnitski.github.io/agents.md): for agents acting for someone - where to go for each task, and the rules
 - [Strawberry Dash](https://velesnitski.github.io/dino/): a browser game for kids, built on this site (canvas, no backend)
 - [sitemap.xml](https://velesnitski.github.io/sitemap.xml) · [robots.txt](https://velesnitski.github.io/robots.txt)
 
-Last updated: 2026-10-22
+Last updated: 2026-12-29
